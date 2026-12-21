@@ -9,7 +9,6 @@ brews = [
     "eza",
 ]
 casks = [
-    "ghostty",
     "zed",
 ]
 
